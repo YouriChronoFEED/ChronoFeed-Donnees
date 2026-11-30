@@ -1,5 +1,14 @@
 [
   {
+    "id": 8,
+    "nom": "CPVL",
+    "nomComplet": "CLUB DE PATINAGE DE VITESSE DE LONGUEUIL",
+    "type": 2,
+    "typeLibelle": "Club",
+    "detail": "",
+    "logo": "logos/8.png"
+  },
+  {
     "id": 4,
     "nom": "CPVS",
     "nomComplet": "CLUB DE PATINAGE DE VITESSE DE SHERBROOKE",
