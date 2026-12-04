@@ -1,5 +1,14 @@
 [
   {
+    "id": 11,
+    "nom": "ARPVSLSJ",
+    "nomComplet": "ASSOCIATION RÉGIONALE DE PATINAGE DE VITESSE SAGUENEY LAC ST-JEAN",
+    "type": 3,
+    "typeLibelle": "Association régionale",
+    "detail": "",
+    "logo": "logos/11.png"
+  },
+  {
     "id": 8,
     "nom": "CPVL",
     "nomComplet": "CLUB DE PATINAGE DE VITESSE DE LONGUEUIL",
