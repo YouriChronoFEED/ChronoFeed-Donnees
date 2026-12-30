@@ -7,7 +7,7 @@ Ce dépôt est **écrit par ChronoFEED-Licences** (onglet « Données communes �
 à la main. Le fichier `manifeste.json` est signé ; les produits refusent tout paquet qui n'est pas signé par
 Technofeed.
 
-Version 13 — 2026-12-29 14:13
+Version 17 — 2026-12-30 10:52
 
 | Table | Rangées |
 |---|---:|
@@ -27,4 +27,4 @@ Version 13 — 2026-12-29 14:13
 | regle_elimination | 1 |
 | epreuve | 9 |
 | type_annotation_course | 13 |
-| gabarit_evenement | 5 |
+| gabarit_evenement | 11 |
